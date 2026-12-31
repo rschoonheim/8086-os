@@ -13,5 +13,7 @@ processor without implementing any other parts of an OS. More information about 
 found [Here](01-segmentation/README.md).
 
 ### 02 - Command-line interface (CLI)
+[Read me](02-cli/README.md)
 
-[Here](02-cli/README.md)
+### 03 - Context Switch
+[Read me](03-context-switch/README.md)
